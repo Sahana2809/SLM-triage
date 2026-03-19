@@ -1,0 +1,43 @@
+{
+  "leave_types": {
+    "sick": {
+      "column": "sick_leave",
+      "max_per_year": 10,
+      "max_consecutive_days": 3,
+      "requires_medical_certificate": true,
+      "advance_notice_days": 0
+    },
+    "casual": {
+      "column": "casual_leave",
+      "max_per_year": 8,
+      "max_consecutive_days": 2,
+      "requires_medical_certificate": false,
+      "advance_notice_days": 1
+    },
+    "vacation": {
+      "column": "vacation_leave",
+      "max_per_year": 15,
+      "max_consecutive_days": 10,
+      "requires_medical_certificate": false,
+      "advance_notice_days": 7
+    }
+  },
+  "auto_approval_rules": {
+    "min_remaining_balance": 1,
+    "no_overlapping_requests": true,
+    "max_team_absence_percent": 30
+  },
+  "rejection_reasons": {
+    "insufficient_balance": "You do not have sufficient {leave_type} leave balance. Remaining: {remaining} days.",
+    "exceeds_max_consecutive": "Request exceeds maximum consecutive days ({max_days}) for {leave_type} leave.",
+    "invalid_employee": "Employee ID not found in system.",
+    "invalid_leave_type": "Invalid leave type. Supported types: sick, casual, vacation."
+  },
+  "response_templates": {
+    "request_employee_id": "Please enter your Employee ID (e.g., EMP001):",
+    "request_leave_details": "Please specify leave type (sick/casual/vacation) and number of days (e.g., 'sick leave for 2 days'):",
+    "confirm_request": "Confirm leave request: {leave_type} leave for {days} day(s). Employee: {employee_name} ({employee_id}). Type 'yes' to confirm or 'no' to cancel.",
+    "approval_success": "Leave request approved. {leave_type} leave for {days} day(s) has been recorded. Remaining {leave_type} leave: {remaining} days.",
+    "request_cancelled": "Leave request cancelled."
+  }
+}

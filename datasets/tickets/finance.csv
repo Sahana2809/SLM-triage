@@ -1,0 +1,2 @@
+ticket_id,timestamp,employee_id,subject,message,source,status
+TKT-C501A2A6,2026-01-19T14:52:45.625349,EMP005,Interactive Issue Report,My salary was credited incorrectly this month,chat,NEW

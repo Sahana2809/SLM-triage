@@ -1,0 +1,278 @@
+[
+    {
+        "text": "I want to request leave",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "I need to take some time off",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "Can I apply for leave?",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "I would like to request a leave",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "Apply for leave",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "Request leave",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "I need leave",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "Take leave",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "Submit leave request",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "I want to take time off work",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "Can I get some days off?",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "I need to be away from work",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "How do I request leave?",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "Leave application",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "I want vacation days",
+        "label": "leave_request_start"
+    },
+    {
+        "text": "EMP001",
+        "label": "employee_id_input"
+    },
+    {
+        "text": "EMP025",
+        "label": "employee_id_input"
+    },
+    {
+        "text": "My ID is EMP042",
+        "label": "employee_id_input"
+    },
+    {
+        "text": "Employee ID EMP100",
+        "label": "employee_id_input"
+    },
+    {
+        "text": "EMP077",
+        "label": "employee_id_input"
+    },
+    {
+        "text": "ID: EMP015",
+        "label": "employee_id_input"
+    },
+    {
+        "text": "It's EMP088",
+        "label": "employee_id_input"
+    },
+    {
+        "text": "My employee number is EMP033",
+        "label": "employee_id_input"
+    },
+    {
+        "text": "sick leave",
+        "label": "leave_reason"
+    },
+    {
+        "text": "I am not feeling well",
+        "label": "leave_reason"
+    },
+    {
+        "text": "casual leave for personal work",
+        "label": "leave_reason"
+    },
+    {
+        "text": "vacation leave for family trip",
+        "label": "leave_reason"
+    },
+    {
+        "text": "sick leave for 2 days",
+        "label": "leave_reason"
+    },
+    {
+        "text": "I have a fever",
+        "label": "leave_reason"
+    },
+    {
+        "text": "Need casual leave for 1 day",
+        "label": "leave_reason"
+    },
+    {
+        "text": "vacation for 5 days",
+        "label": "leave_reason"
+    },
+    {
+        "text": "Medical appointment",
+        "label": "leave_reason"
+    },
+    {
+        "text": "Family emergency",
+        "label": "leave_reason"
+    },
+    {
+        "text": "Personal emergency",
+        "label": "leave_reason"
+    },
+    {
+        "text": "sick 3 days",
+        "label": "leave_reason"
+    },
+    {
+        "text": "casual 2 days for wedding",
+        "label": "leave_reason"
+    },
+    {
+        "text": "vacation 10 days for travel",
+        "label": "leave_reason"
+    },
+    {
+        "text": "Not well, need sick leave",
+        "label": "leave_reason"
+    },
+    {
+        "text": "Going on vacation for a week",
+        "label": "leave_reason"
+    },
+    {
+        "text": "How many leaves do I have?",
+        "label": "leave_balance_inquiry"
+    },
+    {
+        "text": "What is my leave balance?",
+        "label": "leave_balance_inquiry"
+    },
+    {
+        "text": "Check my remaining leaves",
+        "label": "leave_balance_inquiry"
+    },
+    {
+        "text": "How much leave do I have left?",
+        "label": "leave_balance_inquiry"
+    },
+    {
+        "text": "Show my leave balance",
+        "label": "leave_balance_inquiry"
+    },
+    {
+        "text": "Remaining vacation days",
+        "label": "leave_balance_inquiry"
+    },
+    {
+        "text": "How many sick leaves remaining?",
+        "label": "leave_balance_inquiry"
+    },
+    {
+        "text": "What's my casual leave balance?",
+        "label": "leave_balance_inquiry"
+    },
+    {
+        "text": "Leave status",
+        "label": "leave_balance_inquiry"
+    },
+    {
+        "text": "Available leaves",
+        "label": "leave_balance_inquiry"
+    },
+    {
+        "text": "Cancel my leave request",
+        "label": "leave_cancel"
+    },
+    {
+        "text": "I want to cancel the leave",
+        "label": "leave_cancel"
+    },
+    {
+        "text": "Never mind, cancel it",
+        "label": "leave_cancel"
+    },
+    {
+        "text": "Don't submit the leave",
+        "label": "leave_cancel"
+    },
+    {
+        "text": "Cancel",
+        "label": "leave_cancel"
+    },
+    {
+        "text": "No, cancel the request",
+        "label": "leave_cancel"
+    },
+    {
+        "text": "Abort leave request",
+        "label": "leave_cancel"
+    },
+    {
+        "text": "Stop the leave application",
+        "label": "leave_cancel"
+    },
+    {
+        "text": "yes",
+        "label": "confirmation_yes"
+    },
+    {
+        "text": "Yes, confirm",
+        "label": "confirmation_yes"
+    },
+    {
+        "text": "Confirm",
+        "label": "confirmation_yes"
+    },
+    {
+        "text": "Yes please",
+        "label": "confirmation_yes"
+    },
+    {
+        "text": "Approved",
+        "label": "confirmation_yes"
+    },
+    {
+        "text": "Go ahead",
+        "label": "confirmation_yes"
+    },
+    {
+        "text": "Submit it",
+        "label": "confirmation_yes"
+    },
+    {
+        "text": "no",
+        "label": "confirmation_no"
+    },
+    {
+        "text": "No, don't submit",
+        "label": "confirmation_no"
+    },
+    {
+        "text": "Reject",
+        "label": "confirmation_no"
+    },
+    {
+        "text": "No thanks",
+        "label": "confirmation_no"
+    },
+    {
+        "text": "Decline",
+        "label": "confirmation_no"
+    }
+]

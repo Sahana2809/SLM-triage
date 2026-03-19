@@ -1,0 +1,2 @@
+ticket_id,timestamp,employee_id,subject,message,source,status
+TKT-59DD49AB,2026-01-19T14:41:54.884339,Unknown,Issue Report,<ORG><ORG> access is not working on my laptop.,chat,NEW
